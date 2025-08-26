@@ -6,7 +6,7 @@ You are given a set of instructions to create test scripts based on the test ste
 **Firstly, ensure that you are following the steps mentioned in the CommonInstruction.instructions.md file.**
 
 # Create Test Scripts
-- Test Script name should be the same as the test step name but the file extension should be `.spec.md`.
+- Test Script name should be the same as the test step name but the file extension should be `.spec.ts`.
 - Use Exact keyword for buttons and links to ensure the correct element is selected.
 - Use timeout of 15 seconds for each locator to ensure elements are loaded before interacting with them.
 
