@@ -1,4 +1,3 @@
-import { AzureTestParser } from './utils/azureParser';
 import { PromptConverter } from './utils/promptConverter';
 import { AzureDevOpsService, AzureDevOpsConfig } from './utils/azureDevOpsService';
 import * as fs from 'fs/promises';

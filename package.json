@@ -6,7 +6,9 @@
     "test": "tests"
   },
   "scripts": {
-    "convert": "ts-node src/cli.ts"
+    "convert": "ts-node src/cli.ts",
+    "test:run": "ts-node src/executeAndUpdateTests.ts",
+    "test": "npx playwright test"
   },
   "repository": {
     "type": "git",
